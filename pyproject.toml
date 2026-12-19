@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-research-worker"
+version = "0.1.0"
+description = "Local document search and optional extraction for a cloud research lead"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+research-worker = "local_research_worker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

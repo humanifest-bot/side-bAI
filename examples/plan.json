@@ -1,0 +1,7 @@
+{
+  "question": "Did the fictional library's extended hours increase visits?",
+  "queries": [
+    {"label": "support", "terms": ["visits increased", "evening visitors"]},
+    {"label": "contrary", "terms": ["construction", "visits decreased", "holiday"]}
+  ]
+}
