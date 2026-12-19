@@ -1,4 +1,4 @@
-# Local Research Worker
+# side-bAI
 
 A small proof of concept for a cloud research lead using local document processing. The lead writes a search plan, the worker returns source lines, and the lead checks the evidence and reaches a conclusion.
 
@@ -19,7 +19,7 @@ cat "$work_dir/packet.json"
 
 The example documents are fictional. The index is created exclusively and an existing file is never overwritten by the index command. Keep the index outside the source directory. If indexing fails, the new index may be incomplete.
 
-Alternatively, install the package in a virtual environment with `python3 -m pip install -e .` and use the `research-worker` command.
+Alternatively, install the package in a virtual environment with `python3 -m pip install -e .` and use the `side-bai` command. The `research-worker` command remains available.
 
 ## Lead workflow
 

@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "local-research-worker"
+name = "side-bAI"
 version = "0.1.0"
 description = "Local document search and optional extraction for a cloud research lead"
 readme = "README.md"
@@ -12,6 +12,7 @@ license = {text = "MIT"}
 dependencies = []
 
 [project.scripts]
+side-bai = "local_research_worker.cli:main"
 research-worker = "local_research_worker.cli:main"
 
 [tool.setuptools.packages.find]
